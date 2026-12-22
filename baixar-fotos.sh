@@ -9,7 +9,6 @@ for p in \
  2023/09/Ana-Rafaela-768x1046.png \
  2023/09/Cliente-10.jpeg 2023/09/Cliente-2-3.jpeg 2023/09/Cliente-3-2.jpeg 2023/09/Cliente-4-3.jpeg \
  2023/09/Cliente-5-3.jpeg 2023/09/Cliente-6-3.jpeg 2023/09/Cliente-7-3.jpeg 2023/09/Cliente-8-3.jpeg \
- 2023/10/Depilacao.jpeg 2023/10/Depilacao-2.jpeg 2023/10/Depilacao-3.jpeg \
  2023/10/Manicure.jpeg 2023/10/Manicure-2.jpeg 2023/10/Sobrancelha.jpeg \
  2023/09/WhatsApp-Image-2023-09-13-at-11.55.28-5.jpeg 2023/09/2022-09-08-1-cortada-1.jpg \
  2023/09/WhatsApp-Image-2023-09-13-at-11.55.28.jpeg 2023/09/2023-05-09-1.jpg 2023/09/2022-09-08-2.jpg \
